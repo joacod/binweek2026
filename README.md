@@ -2,8 +2,6 @@
 
 **The Hive Reunion.** Fly Binagora’s bee along the Mar del Plata coast, pick up alfajores, churros and rabas, and meet the hive at the Hermitage Hotel.
 
-Play it at [binweek2026.vercel.app](https://binweek2026.vercel.app/).
-
 ## Controls
 
 Hold Space, W, ↑, or the screen to rise. Release to fall. Slide with A/D, the arrow keys, or a sideways drag. The on-screen buttons do the same thing.
